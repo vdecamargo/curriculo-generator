@@ -17,3 +17,7 @@ opt-level = "s"
 lto = true
 codegen-units = 1
 strip = true
+
+# Desativa o otimizador secundario para evitar o erro de Bulk Memory
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false

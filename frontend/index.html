@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurriculoGenerator — Gerador de Currículos Privado e Otimizado para ATS</title>
+    <meta name="description" content="Gerador de currículos ultrarrápido, 100% privado e otimizado para ATS, rodando nativamente no seu navegador via WebAssembly.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="header-title">
+                <h1>CurriculoGenerator</h1>
+                <p>100% privado · Roda no seu navegador · Otimizado para ATS</p>
+            </div>
+            <div class="header-actions">
+                <button id="importBtn" class="btn btn-secondary">📥 Importar JSON</button>
+                <button id="exportBtn" class="btn btn-secondary">📤 Exportar JSON</button>
+                <button id="downloadPdfBtn" class="btn btn-primary">📄 Baixar PDF</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <div class="main-grid">
+            <!-- Coluna do formulário -->
+            <div>
+                <div class="panel">
+                    <h2>Informações Pessoais</h2>
+                    <div class="form-grid">
+                        <input type="text" id="fullName" placeholder="Nome Completo *" class="form-control">
+                        <input type="email" id="email" placeholder="E-mail *" class="form-control">
+                        <input type="tel" id="phone" placeholder="Telefone" class="form-control">
+                        <input type="text" id="location" placeholder="Localização (Cidade, Estado)" class="form-control">
+                        <input type="text" id="linkedin" placeholder="LinkedIn (linkedin.com/in/voce)" class="form-control">
+                        <input type="text" id="website" placeholder="Website / Portfólio" class="form-control">
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h2>Resumo Profissional</h2>
+                    <textarea id="summary" placeholder="Descreva seu perfil profissional em 50–100 palavras..." class="form-control"></textarea>
+                </div>
+
+                <div class="panel">
+                    <h2>Experiência Profissional</h2>
+                    <div id="experienceList"></div>
+                    <button id="addExperienceBtn" class="btn btn-success">+ Adicionar Experiência</button>
+                </div>
+
+                <div class="panel">
+                    <h2>Formação Acadêmica</h2>
+                    <div id="educationList"></div>
+                    <button id="addEducationBtn" class="btn btn-success">+ Adicionar Formação</button>
+                </div>
+
+                <div class="panel">
+                    <h2>Habilidades</h2>
+                    <textarea id="skills" placeholder="Separe por vírgulas (ex: Rust, JavaScript, React)" class="form-control"></textarea>
+                </div>
+
+                <div class="panel">
+                    <h2>Projetos</h2>
+                    <div id="projectsList"></div>
+                    <button id="addProjectBtn" class="btn btn-success">+ Adicionar Projeto</button>
+                </div>
+
+                <div class="panel">
+                    <h2>Validação ATS</h2>
+                    <p class="subtitle">Atalhos: Ctrl+Enter valida · Ctrl+S exporta JSON</p>
+                    <button id="validateBtn" class="btn btn-purple">Validar Currículo</button>
+                    <div id="atsResult" class="hidden">
+                        <div class="ats-header">
+                            <div id="atsScoreBadge" class="ats-badge">Score: 0</div>
+                            <span id="atsStatus"></span>
+                        </div>
+                        <div id="atsIssues"></div>
+                        <div id="atsSuggestions" style="margin-top: 16px;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna de preview -->
+            <div>
+                <div class="panel preview-sticky">
+                    <h2>Pré-visualização</h2>
+                    <div id="preview" class="preview-container">
+                        <div class="spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <input type="file" id="fileInput" accept=".json,application/json" class="hidden">
+    <script type="module" src="main.js"></script>
+</body>
+</html>

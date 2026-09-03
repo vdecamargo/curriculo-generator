@@ -2,7 +2,7 @@
 
 > Um gerador de currículos **100% privado, ultrarrápido e otimizado para ATS** (Applicant Tracking Systems), desenvolvido em **Rust (WebAssembly)** e executado inteiramente no lado do cliente (client-side) direto no navegador.
 
-[![Deploy GitHub Pages](https://github.com/SEU_USUARIO/SEU_REPOSITORIO/actions/workflows/deploy.yml/badge.svg)](https://github.com/SEU_USUARIO/SEU_REPOSITORIO/actions/workflows/deploy.yml)
+[![Deploy GitHub Pages]](https://vdecamargo.github.io/curriculo-generator/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Rust](https://img.shields.io/badge/Rust-WebAssembly-orange.svg)](https://www.rust-lang.org/)
 

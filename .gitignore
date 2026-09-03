@@ -1,0 +1,14 @@
+# Rust / Cargo
+/target/
+Cargo.lock
+
+# WebAssembly (Gerado automaticamente pelo GitHub Actions)
+pkg/
+/frontend/pkg/
+
+# Sistema Operacional / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

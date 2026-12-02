@@ -57,3 +57,7 @@ O motor em Rust deste projeto é construído sobre o ombro de gigantes open-sour
 * **[wasm-bindgen](https://github.scom/rustwasm/wasm-bindgen)** (Licença MIT / Apache-2.0) – Facilita a comunicação e interoperabilidade entre JavaScript e código Rust compilado para WebAssembly.
 * **[serde](https://serde.rs/) & serde_json** (Licença MIT / Apache-2.0) – Framework robusto e eficiente para serialização e desserialização de estruturas de dados em JSON.
 * **[console_error_panic_hook](https://github.com/rustwasm/console_error_panic_hook)** (Licença MIT / Apache-2.0) – Redireciona mensagens de pânico do Rust para o console do navegador (`console.error`), facilitando o debug no frontend.
+* Os textos integrais das licenças de terceiros estão disponíveis em [THIRD_PARTY_LICENSES.txt](./THIRD_PARTY_LICENSES.txt).
+
+## 📄 Licença
+Este projeto está licenciado sob a **Licença MIT** — consulte o arquivo [LICENSE](./LICENSE).

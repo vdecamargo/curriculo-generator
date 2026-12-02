@@ -30,6 +30,14 @@ jobs:
           cd core-rust
           wasm-pack build --target web --release -d ../frontend/pkg
 
+            - name: Compilar projeto Wasm
+              run: |
+          cd core-rust
+          wasm-pack build --target web --release -d ../frontend/pkg
+          cp ../LICENSE ../frontend/LICENSE.txt
+          cp ../THIRD_PARTY_LICENSES.txt ../frontend/THIRD_PARTY_LICENSES.txt
+    
+
       - name: Configurar Pages
         uses: actions/configure-pages@v4
 
